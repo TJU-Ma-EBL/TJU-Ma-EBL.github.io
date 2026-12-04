@@ -25,7 +25,7 @@
     "eyebrow": "",
     "heading": "Embodied Brain Lab (EBL)",
     "paragraphs": [
-      "The EBL focuses on agent driven embodied brain research on Embodied Intelligence, robotics, UAV, unmanned systems, and other fields, such as Physical AI, Agentic AI, AI4Engr, etc."
+      "The EBL focuses on self-evolving RSI embodied brain, self-evolving RSI4Sci&Engr, agent-driven AI, embodied intelligent robots, embodied UAV systems, etc."
     ],
     "recruitment": ""
   },
@@ -704,6 +704,30 @@
             "url": "https://orcid.org/0009-0004-9374-2552"
           },
           {
+            "name": "Jun Xie",
+            "englishName": "Jun Xie",
+            "role": "",
+            "initials": "JX",
+            "photo": "assets/images/people/xiejun-phd.jpg",
+            "links": [
+              {
+                "label": "Xiaohongshu",
+                "url": "https://xhslink.cn/o/tpVY55kdc"
+              },
+              {
+                "label": "Bilibili",
+                "url": "https://b23.tv/6r42IAN"
+              }
+            ]
+          },
+          {
+            "name": "Junliang Zhang",
+            "englishName": "Junliang Zhang",
+            "role": "",
+            "initials": "JL",
+            "photo": "assets/images/people/zhangjunliang-phd.jpg"
+          },
+          {
             "name": "Kairong Tu",
             "englishName": "Kairong Tu",
             "role": "Embodied Agents, Runtime Assurance, and Continual Reliability",
@@ -742,23 +766,6 @@
         "english": "",
         "emptyMessage": "Profiles to be added.",
         "members": [
-          {
-            "name": "Jun Xie",
-            "englishName": "Jun Xie",
-            "role": "",
-            "initials": "JX",
-            "photo": "assets/images/people/xiejun.jpg",
-            "links": [
-              {
-                "label": "Xiaohongshu",
-                "url": "https://xhslink.cn/o/tpVY55kdc"
-              },
-              {
-                "label": "Bilibili",
-                "url": "https://b23.tv/6r42IAN"
-              }
-            ]
-          },
           {
             "name": "Jiahe Zhang",
             "englishName": "Jiahe Zhang",
@@ -881,11 +888,11 @@
             ]
           },
           {
-            "name": "Junliang Zhang",
-            "englishName": "Junliang Zhang",
+            "name": "Jiawei Zhang",
+            "englishName": "Jiawei Zhang",
             "role": "",
-            "initials": "JL",
-            "photo": "assets/images/people/zhangjunliang-interns.jpg"
+            "initials": "JZ",
+            "photo": "assets/images/people/zhangjiawei-interns.jpg"
           },
           {
             "name": "Keyao Xu",
@@ -915,6 +922,20 @@
             "role": "",
             "initials": "XL",
             "photo": "assets/images/people/luxuanyuInterns.jpg"
+          },
+          {
+            "name": "Yangguang Sun",
+            "englishName": "Yangguang Sun",
+            "role": "",
+            "initials": "YS",
+            "photo": "assets/images/people/sunyangguang-interns.jpg"
+          },
+          {
+            "name": "Yubo Zhang",
+            "englishName": "Yubo Zhang",
+            "role": "",
+            "initials": "YZ",
+            "photo": "assets/images/people/zhangyubo-interns.jpg"
           }
         ]
       }
