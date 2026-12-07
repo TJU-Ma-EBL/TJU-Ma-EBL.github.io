@@ -704,23 +704,6 @@
             "url": "https://orcid.org/0009-0004-9374-2552"
           },
           {
-            "name": "Jun Xie",
-            "englishName": "Jun Xie",
-            "role": "",
-            "initials": "JX",
-            "photo": "assets/images/people/xiejun-phd.jpg",
-            "links": [
-              {
-                "label": "Xiaohongshu",
-                "url": "https://xhslink.cn/o/tpVY55kdc"
-              },
-              {
-                "label": "Bilibili",
-                "url": "https://b23.tv/6r42IAN"
-              }
-            ]
-          },
-          {
             "name": "Junliang Zhang",
             "englishName": "Junliang Zhang",
             "role": "",
@@ -766,6 +749,23 @@
         "english": "",
         "emptyMessage": "Profiles to be added.",
         "members": [
+          {
+            "name": "Jun Xie",
+            "englishName": "Jun Xie",
+            "role": "",
+            "initials": "JX",
+            "photo": "assets/images/people/xiejun-master.jpg",
+            "links": [
+              {
+                "label": "Xiaohongshu",
+                "url": "https://xhslink.cn/o/tpVY55kdc"
+              },
+              {
+                "label": "Bilibili",
+                "url": "https://b23.tv/6r42IAN"
+              }
+            ]
+          },
           {
             "name": "Jiahe Zhang",
             "englishName": "Jiahe Zhang",
