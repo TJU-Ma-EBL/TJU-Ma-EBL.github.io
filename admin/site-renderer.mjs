@@ -118,7 +118,13 @@ const teamContent = `<section class="page-section" id="people" aria-labelledby="
   + team.groups.map(group => `<section class="team-group"${group.id ? ` id="${escape(group.id)}"` : ''}>${sectionTitle(escape(group.title))}${group.members.length ? `<div class="members">${group.members.map(memberCard).join('')}</div>` : `<p class="group-empty">${escape(group.emptyMessage || 'Member information will be added soon.')}</p>`}</section>`).join('')
   + `</section>`;
 
-const joinContent = `<section class="page-section" id="join" aria-labelledby="join-title">` + pageHeading('join', 'Join Us', join.intro) + `<p class="join-note">Please send your application materials to ${email()}. Email subject format: <span class="subject">${escape(join.subject)}</span>. ${escape(join.culture)}</p></section>`;
+const mailto = value => escape(value).replace(/([A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,})/g, '<a href="mailto:$1">$1</a>');
+const joinBlock = block => `<div class="join-block"><h3>${escape(block.heading)}</h3>${block.items?.length ? `<ul>${block.items.map(item => `<li>${mailto(item)}</li>`).join('')}</ul>` : ''}</div>`;
+const joinIntro = (join.intro || '').split('\n').map(line => line.trim()).filter(Boolean).map(line => `<p class="join-intro">${escape(line)}</p>`).join('');
+const joinContent = `<section class="page-section" id="join" aria-labelledby="join-title"><header class="page-heading"><h2 id="join-title">Join Us</h2>`
+  + (join.headline ? `<p class="join-headline">${escape(join.headline)}</p>` : '')
+  + (join.subheadline ? `<p class="join-subheadline">${escape(join.subheadline)}</p>` : '')
+  + `</header>${joinIntro}${(join.sections || []).map(joinBlock).join('')}</section>`;
 
 const contactContent = `<section class="page-section" id="contact" aria-labelledby="contact-title">` + pageHeading('contact', 'Contact', contact.intro) + `<dl class="contact-list"><div><dt>Email</dt><dd>${email()}</dd></div></dl></section>`;
 

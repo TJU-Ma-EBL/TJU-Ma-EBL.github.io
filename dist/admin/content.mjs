@@ -61,9 +61,10 @@ export function validateContent(data, { knownAssets } = {}) {
   const groups = list(team.groups, 'Student groups');
   if (groups.length !== 3 || groups.map(g => g?.id).join(',') !== 'phd,masters,interns') fail('Keep the three student groups in order: phd, masters, interns.');
   groups.forEach((g,i) => { g = fields(g, `Student group ${i+1}`, ['id','title','english','emptyMessage'], ['id','title']); list(g.members, `${g.title || 'Group'} members`).forEach((p,j) => person(p, `${g.title || 'Group'} member ${j+1}`)); });
-  const join = fields(data.join, 'Join Us', ['intro','subject','cultureTitle','cultureEnglish','culture','sourceUrl'], ['intro','subject']);
-  list(join.positions, 'Open positions').forEach((p,i) => fields(p, `Position ${i+1}`, ['title','english','description','note'], ['title','description']));
-  list(join.application, 'Application instructions').forEach((p,i) => text(p, `Application instruction ${i+1}`, true)); url(join.sourceUrl, 'Recruitment source');
+  const join = fields(data.join, 'Join Us', ['headline','subheadline','intro','subject','cultureTitle','cultureEnglish','culture','sourceUrl'], ['intro']);
+  list(join.sections || [], 'Join sections').forEach((p,i) => { const s = fields(p, `Join section ${i+1}`, ['heading'], ['heading']); list(s.items || [], `Join section ${i+1} items`).forEach((t,j) => text(t, `Join section ${i+1} item ${j+1}`, true)); });
+  list(join.positions || [], 'Open positions').forEach((p,i) => fields(p, `Position ${i+1}`, ['title','english','description','note'], ['title','description']));
+  list(join.application || [], 'Application instructions').forEach((p,i) => text(p, `Application instruction ${i+1}`, true)); url(join.sourceUrl, 'Recruitment source');
   fields(data.contact, 'Contact', ['intro','visit','directions'], ['intro']);
   const alumni = fields(data.alumni || {}, 'Alumni', ['intro'], []);
   list(alumni.members || [], 'Alumni members').forEach((p,i) => { const item = fields(p, `Alumni ${i+1}`, ['name','affiliation','url'], ['name']); url(item.url, `Alumni ${i+1}: URL`); });

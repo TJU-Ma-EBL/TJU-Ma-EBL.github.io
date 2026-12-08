@@ -1004,14 +1004,48 @@
     ]
   },
   "join": {
-    "intro": "We welcome passionate postdocs, Ph.D. students, master's students, and undergraduate interns with solid engineering skills and the ambition to publish high-level papers in the field of agent driven embodied brain to join our group.",
-    "positions": [],
-    "application": [],
-    "subject": "[Position] – Name – University – Grade – Research Interest",
-    "cultureTitle": "Recruitment",
-    "cultureEnglish": "",
-    "culture": "Recruitment is open on an ongoing basis.",
-    "sourceUrl": "https://sai.tju.edu.cn/info/1361/6321.htm"
+    "headline": "✨ Tianjin University | Prof. Ma Xiaoguang’s Group",
+    "subheadline": "Year-round Recruitment: Agent-Driven Humanoid Robotics",
+    "intro": "If you want to dive deep into cutting-edge research on humanoid self-evolution, RSI and WSP — this is for you.\nOur group focuses on agent-driven embodied intelligence and conducts frontier research on humanoid robotics around RSI, WSP and related topics. Positions are open continuously, and we are looking for like-minded collaborators!",
+    "sections": [
+      {
+        "heading": "🎯 Open to",
+        "items": [
+          "Undergraduate interns, master’s students, PhD candidates, postdoctoral researchers and young faculty members"
+        ]
+      },
+      {
+        "heading": "✅ What we expect",
+        "items": [
+          "Background in humanoid robotics; familiarity with platforms such as Unitree and Accelerated Evolution is a plus",
+          "Hands-on skills in robot loco-manipulation and robotic software development",
+          "Strong passion for humanoid self-evolution, embodied intelligence and agent autonomous decision-making",
+          "Self-motivated, ready to tackle challenging engineering and research problems, and able to conduct closed-loop experiments on real robots"
+        ]
+      },
+      {
+        "heading": "📌 What you will work on",
+        "items": [
+          "Research on RSI recursive self-evolution, WSP reactive planning, and agent-driven humanoid manipulation",
+          "Hardware-software adaptation, skill iteration and closed-loop validation on physical humanoid robots",
+          "Publications in top conferences/journals, advanced self-evolution benchmarking, and industry-academia collaborations"
+        ]
+      },
+      {
+        "heading": "💡 Why join us",
+        "items": [
+          "Backed by Tianjin University, with abundant research resources and complete robotic hardware platforms",
+          "PI actively engaged in embodied intelligence and humanoid robotics, balancing academic innovation and industrial translation",
+          "Support for paper publication, technology transfer, research mentoring and academic exchanges"
+        ]
+      },
+      {
+        "heading": "📩 How to apply",
+        "items": [
+          "Send your CV together with relevant projects, code repositories or publications to coltlight@163.com"
+        ]
+      }
+    ]
   },
   "contact": {
     "intro": "For research collaboration, academic exchange, or applications, email Xiaoguang Ma.",
