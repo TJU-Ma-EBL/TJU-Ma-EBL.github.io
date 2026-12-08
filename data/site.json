@@ -831,6 +831,13 @@
             "photo": "assets/images/people/sunwenjie-master.jpg"
           },
           {
+            "name": "Xuanyu Lu",
+            "englishName": "Xuanyu Lu",
+            "role": "",
+            "initials": "XL",
+            "photo": "assets/images/people/luxuanyu-master.jpg"
+          },
+          {
             "name": "Yang Chen",
             "englishName": "Yang Chen",
             "role": "",
@@ -858,13 +865,6 @@
             "initials": "ZZ",
             "photo": "assets/images/people/zhouzhou-master.jpg",
             "note": "Co-advised with Prof. Qinghua Hu"
-          },
-          {
-            "name": "Zirong Zhang",
-            "englishName": "Zirong Zhang",
-            "role": "",
-            "initials": "ZZ",
-            "photo": "assets/images/people/zhangzirong-master.jpg"
           }
         ]
       },
@@ -915,13 +915,6 @@
             "role": "",
             "initials": "XW",
             "photo": "assets/images/people/wanxingyouInterns.jpg"
-          },
-          {
-            "name": "Xuanyu Lu",
-            "englishName": "Xuanyu Lu",
-            "role": "",
-            "initials": "XL",
-            "photo": "assets/images/people/luxuanyuInterns.jpg"
           },
           {
             "name": "Yangguang Sun",
