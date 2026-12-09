@@ -706,9 +706,10 @@
           {
             "name": "Junliang Zhang",
             "englishName": "Junliang Zhang",
-            "role": "",
+            "role": "RSI Embodied Brains",
             "initials": "JL",
-            "photo": "assets/images/people/zhangjunliang-phd.jpg"
+            "photo": "assets/images/people/zhangjunliang-phd.jpg",
+            "url": "https://junliangtju.github.io/"
           },
           {
             "name": "Kairong Tu",
