@@ -71,15 +71,15 @@
       "englishTitle": "",
       "titleLang": "en",
       "authors": "Meilin Suo et al.",
-      "venue": "Preprints.org, 2026 · DOI:10.20944/preprints202611.1563.v1",
+      "venue": "arXiv preprint, 2026 · arXiv:2612.16642",
       "area": "Robotic Self-Improvement",
       "abstract": "A deployable embodied recursive self-improvement (RSI) framework built on a constraints-as-policy principle, running closed-loop RSI on uncalibrated real robots instead of remaining simulation-bound: in-context-learning logical constraints parse real-world demonstrations to guide segment selection, outcome assessment, and experience reuse, while segmentwise trajectory tuning (STT) physical constraints suppress editing errors accumulated from disturbances in complex deployment. It ranks No.1 on the RoboDojo benchmark with an 80.33% success rate and an 83.88 mean score, providing one of the earliest RSI demonstrations on real robots.",
       "selected": true,
       "image": "assets/images/paper/LoopROS-A-Deployable-Embodied-Recursive-Self-Improvement-Framework-Based-on-Logical-and-Physical-Constraints.jpg",
       "links": [
         {
-          "label": "Preprints",
-          "url": "https://www.preprints.org/manuscript/202611.1563"
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2612.16642"
         }
       ],
       "note": "Preprint; not peer-reviewed. Meilin Suo, Jun Xie, and Junliang Zhang contributed equally."
